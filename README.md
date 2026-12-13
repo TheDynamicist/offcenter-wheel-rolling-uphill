@@ -4,7 +4,7 @@
 
 Release a wheel from rest on a 12° ramp. Its center of mass is 6 cm uphill of its geometric center. **Which way does it roll?** Run either simulation, then move the center of mass to 3 cm and try again.
 
-[MATLAB script](offcenter_mass_rolling_uphill.m) · [Python script](offcenter_mass_rolling_uphill.py) · [Predict → Run → Explain](exercises/README.md) · [Watch the earlier video on the physics](https://youtu.be/9cgg_NbSGuw)
+[MATLAB script](offcenter_mass_rolling_uphill.m) · [Python script](offcenter_mass_rolling_uphill.py) · [Predict → Run → Explain](experiments/README.md) · [Watch the earlier video on the physics](https://youtu.be/9cgg_NbSGuw)
 
 ![A stick figure watches a wheel climb. The geometric center O rises along the ramp while the orange center of mass G initially drops.](figures/wheel.png)
 
@@ -48,7 +48,7 @@ Restart IDLE and press **F5** in the script window. For a terminal or virtual en
 
 **Check your first run.** With the default settings, $O$ travels about **0.348 m uphill** before reversing at **1.18 s**. At the first turn, `omega` changes from positive to negative. Searching for the greatest saved displacement can pick a later climb. Use the values in `time` to measure motion because the animation plays at quarter speed.
 
-[Try the four experiments, including the energy check at 0.50 s →](exercises/README.md)
+[Try the four experiments, including the energy check at 0.50 s →](experiments/README.md)
 
 <details>
 <summary>Compare wheels A and B in one IDLE session</summary>
