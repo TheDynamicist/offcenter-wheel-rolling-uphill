@@ -117,7 +117,7 @@ Both solvers advance the same two states, $\dot{\phi}=\omega$ and $\dot{\omega}=
 
 ## Credits
 
-James Gibert developed this teaching example for **The Dynamicist** with AI assistance. Both illustrations come from the channel’s Manim animation. The uphill tires in [Honda’s *Cog*](https://www.honda.co.uk/engineroom/cog/) inspired the question. The mechanics problem draws on the Spring 2016 Dynamics Area Exam, Problem 2.
+James Gibert developed this teaching example for **The Dynamicist** with AI assistance. Both illustrations come from the channel’s Manim animation. The uphill tires in [Honda’s *Cog*](https://www.honda.co.uk/engineroom/cog/) inspired the question.
 
 ## License
 
