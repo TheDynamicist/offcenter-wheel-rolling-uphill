@@ -121,4 +121,4 @@ James Gibert developed this teaching example for **The Dynamicist** with AI assi
 
 ## License
 
-Copyright © 2026 James Gibert. The [MIT License](LICENSE) covers the MATLAB and Python source files. Keep the copyright and license notices with copies of the code. The lesson text, exercises, artwork and channel branding are excluded from this license.
+Copyright © 2026 James Gibert. The [MIT License](LICENSE) covers the MATLAB and Python source files. Keep the copyright and license notices with copies of the code. The lesson text, experiments, artwork and channel branding are excluded from this license.
