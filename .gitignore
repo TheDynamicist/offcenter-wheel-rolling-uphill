@@ -1,0 +1,11 @@
+# Local editor and operating system files
+.DS_Store
+*.asv
+*.m~
+*~
+
+# Python environments and bytecode
+__pycache__/
+*.py[cod]
+.venv/
+venv/
